@@ -1,0 +1,206 @@
+{
+  "appgroup_id": "690cae9e5f3e2771d3156f6b",
+  "appgroup_name": "Finanzmanager",
+  "apps": {
+    "kategorien": {
+      "app_id": "690cae764701a533c09cd881",
+      "name": "Kategorien",
+      "controls": {
+        "kategoriename": {
+          "identifier": "kategoriename",
+          "label": "Kategoriename",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "farbe": {
+          "identifier": "farbe",
+          "label": "Farbe",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "rot": "Rot",
+            "blau": "Blau",
+            "gruen": "Gr\u00fcn",
+            "gelb": "Gelb",
+            "orange": "Orange",
+            "lila": "Lila",
+            "rosa": "Rosa",
+            "grau": "Grau"
+          }
+        }
+      }
+    },
+    "ausgabe_erfassen": {
+      "app_id": "690cae7cbedbc62d9620a279",
+      "name": "Ausgabe erfassen",
+      "controls": {
+        "betrag": {
+          "identifier": "betrag",
+          "label": "Betrag (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "kategorie": {
+          "identifier": "kategorie",
+          "label": "Kategorie",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690cae764701a533c09cd881"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Wof\u00fcr?",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        }
+      }
+    },
+    "ausgaben": {
+      "app_id": "690cae7a1d7a6a127cd988f9",
+      "name": "Ausgaben",
+      "controls": {
+        "datum": {
+          "identifier": "datum",
+          "label": "Datum und Uhrzeit",
+          "type": "date",
+          "subtype": "datetimeminute",
+          "fulltype": "date/datetimeminute"
+        },
+        "betrag": {
+          "identifier": "betrag",
+          "label": "Betrag (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "kategorie": {
+          "identifier": "kategorie",
+          "label": "Kategorie",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690cae764701a533c09cd881"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "zahlungsort": {
+          "identifier": "zahlungsort",
+          "label": "Zahlungsort",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "zahlungsmethode": {
+          "identifier": "zahlungsmethode",
+          "label": "Zahlungsmethode",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "bargeld": "Bargeld",
+            "kreditkarte": "Kreditkarte",
+            "debitkarte": "Debitkarte",
+            "paypal": "PayPal",
+            "ueberweisung": "\u00dcberweisung",
+            "sonstige": "Sonstige"
+          }
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "budgets": {
+      "app_id": "690cae7b9a5861660c8e1897",
+      "name": "Budgets",
+      "controls": {
+        "kategorie": {
+          "identifier": "kategorie",
+          "label": "Kategorie",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/690cae764701a533c09cd881"
+        },
+        "budgetbetrag": {
+          "identifier": "budgetbetrag",
+          "label": "Budgetbetrag (EUR)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "zeitraum_typ": {
+          "identifier": "zeitraum_typ",
+          "label": "Zeitraum",
+          "type": "lookup",
+          "subtype": "radio",
+          "fulltype": "lookup/radio",
+          "lookup_data": {
+            "monatlich": "Monatlich",
+            "jaehrlich": "J\u00e4hrlich"
+          }
+        },
+        "gueltig_ab": {
+          "identifier": "gueltig_ab",
+          "label": "G\u00fcltig ab",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "gueltig_bis": {
+          "identifier": "gueltig_bis",
+          "label": "G\u00fcltig bis",
+          "type": "date",
+          "subtype": "date",
+          "fulltype": "date/date"
+        },
+        "notizen": {
+          "identifier": "notizen",
+          "label": "Notizen",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Kategorien",
+      "Ausgabe erfassen",
+      "Ausgaben",
+      "Budgets"
+    ]
+  }
+}
